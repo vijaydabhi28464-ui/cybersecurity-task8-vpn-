@@ -1,0 +1,17 @@
+VPN Tool Used: Proton VPN (Free Tier)
+
+Steps Performed:
+1. Created free windscribe VPN account.
+2. Installed VPN client.
+3. Connected to free VPN server.
+4. Verified IP address change.
+5. Browsed websites through VPN tunnel.
+6. Disconnected VPN and compared speed.
+
+Observations:
+- IP address changed successfully.
+- Traffic was routed through VPN server.
+- Internet speed slightly reduced when VPN was ON.
+
+Conclusion:
+VPN provides privacy by encrypting traffic and hiding real IP, but does not guarantee full anonymity.
